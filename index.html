@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Boceto de la tienda ZL Boutique. Tenis, ropa, gorras y accesorios con envíos a todo México.">
+<title>ZL Boutique | El estilo que te define</title><link rel="stylesheet" href="./styles.css"><script defer src="./catalogo.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 4h13v13H2zM15 9h4l3 4v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20m-16 5h4"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></symbol><symbol id="i-cart" viewBox="0 0 24 24"><path d="M1 3h4l3 13h11l3-10H6"/><circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M3 22a9 9 0 0 1 18 0"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="m2 11 10-9 10 9M5 9v12h5v-6h4v6h5V9"/></symbol><symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l2 13H3L5 8zM8 10V6a4 4 0 0 1 8 0v4"/></symbol><symbol id="i-shirt" viewBox="0 0 24 24"><path d="m8 3 4 2 4-2 6 4-3 5-3-2v11H8V10l-3 2-3-5z"/></symbol><symbol id="i-store" viewBox="0 0 24 24"><path d="M3 10v11h18V10M2 10l3-7h14l3 7M2 10c0 4 5 4 5 0 0 4 5 4 5 0 0 4 5 4 5 0 0 4 5 4 5 0M9 21v-6h6v6"/></symbol><symbol id="i-shoe" viewBox="0 0 24 24"><path d="m2 16 7-4 3-7 4 2 2 6 4 3v4H2zM3 17h18m-11-5 3 2m-1-5 3 2"/></symbol><symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-7-5-9 0 3-2 4-2 4 0-3-1-5-3-8 0 4-4 7-4 13a7 7 0 0 0 7 7z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13.4 8L3 21l1.5-4.6A9 9 0 1 1 21 11.5z"/><path d="M8 7c-3 3 4 10 7 7l-2-2-1 1-2-2 1-1z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol></svg>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header id="inicio">
+ <div class="top"><div class="wide top-row"><span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-truck"/></svg> Envíos nacionales a todo México</span><span class="top-middle"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-card"/></svg> Consulta opciones de pago <b aria-hidden="true">|</b> <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-shield"/></svg> Atención directa</span><a aria-label="Instagram de ZL Boutique" href="https://www.instagram.com/z_lboutiquee/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-instagram"/></svg></a></div></div>
+ <div class="wide main-head">
+  <a class="logo" href="#inicio"><img src="./images/logo.webp" alt="ZL Boutique" width="206" height="65"></a>
+  <form id="search" role="search"><label class="sr" for="query">Buscar productos, marcas o categorías</label><input type="search" id="query" placeholder="Buscar productos, marcas o categorías…" maxlength="100"><button aria-label="Buscar"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></button></form>
+  <div class="actions">
+   <button id="account"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-user"/></svg><span>Mi cuenta</span></button>
+   <button id="favorites"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-heart"/></svg><span>Favoritos</span></button>
+   <button id="open-cart"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-cart"/></svg><span>Carrito</span><b id="count">0</b></button>
+  </div>
+ </div>
+ <nav class="navigation" aria-label="Menú principal"><div class="wide nav-row">
+  <a class="nav-home" href="#inicio"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-home"/></svg> Inicio</a>
+  <a href="#catalogo" data-filter="tenis"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-shoe"/></svg> Tenis</a><a href="#catalogo" data-filter="ropa"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-shirt"/></svg> Ropa</a><a href="#catalogo" data-filter="gorras"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-store"/></svg> Gorras</a><a href="#catalogo" data-filter="accesorios"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-bag"/></svg> Accesorios</a>
+  <a href="#marcas"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-bag"/></svg> Marcas <span aria-hidden="true">⌄</span></a>
+  <button data-info="combos"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-store"/></svg> Combos</button>
+  <button class="promo" data-info="promos"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-fire"/></svg> Promociones</button>
+ </div></nav>
+</header>
+<main id="contenido">
+ <section class="hero" aria-labelledby="hero-title">
+  <div class="wide hero-content"><div class="hero-copy">
+   <p class="collection">Nueva colección</p><h1 id="hero-title">El estilo<br>que te define</h1>
+   <p class="hero-description">Sneakers, ropa y accesorios<br>de las mejores marcas.</p>
+   <a class="cta" href="#catalogo" data-filter="todos"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-bag"/></svg> Comprar ahora <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+  </div></div>
+ </section>
+ <div class="benefits"><div class="wide benefit-grid">
+  <div><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-truck"/></svg><span><strong>Envíos a todo México</strong><small>Cotiza por código postal</small></span></div>
+  <div><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-card"/></svg><span><strong>Opciones de pago</strong><small>Consulta las formas de pago</small></span></div>
+  <div><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-shield"/></svg><span><strong>Confirma tu pedido</strong><small>Precio y disponibilidad por consultar</small></span></div>
+  <div><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-phone"/></svg><span><strong>Atención personalizada</strong><small>vía WhatsApp</small></span></div>
+ </div></div>
+ <section class="wide categories" aria-label="Categorías"><a href="#catalogo" data-filter="tenis" class="category category-tenis"><img src="./images/tenis.webp" alt=""><div><strong>Tenis</strong><span>Ver colección <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span></div></a><a href="#catalogo" data-filter="ropa" class="category category-ropa"><img src="./images/ropa.webp" alt=""><div><strong>Ropa</strong><span>Ver colección <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span></div></a><a href="#catalogo" data-filter="gorras" class="category category-gorras"><img src="./images/gorras.webp" alt=""><div><strong>Gorras</strong><span>Ver colección <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span></div></a><a href="#catalogo" data-filter="accesorios" class="category category-accesorios"><img src="./images/accesorios.webp" alt=""><div><strong>Accesorios</strong><span>Ver colección <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span></div></a></section>
+ <section class="wide brands" id="marcas" aria-labelledby="brand-heading">
+  <div class="brand-heading"><h2 id="brand-heading">Nuestras marcas</h2><p>Las favoritas de la boutique</p></div>
+  <div class="brand-links"><a href="#catalogo" data-brand="Nike"><img src="./images/marca-nike.webp" alt="Nike"></a><a href="#catalogo" data-brand="BOSS"><img src="./images/marca-boss.webp" alt="BOSS"></a><a href="#catalogo" data-brand="HUGO"><img src="./images/marca-hugo.webp" alt="HUGO"></a><a href="#catalogo" data-brand="Louis Vuitton"><img src="./images/marca-lv.webp" alt="Louis Vuitton"></a><a href="#catalogo" data-brand="Balenciaga"><img src="./images/marca-balenciaga.webp" alt="Balenciaga"></a><a href="#catalogo" data-brand="Karl Lagerfeld"><img src="./images/marca-karl.webp" alt="Karl Lagerfeld"></a><a href="#catalogo" data-brand="On"><img src="./images/marca-on.webp" alt="On"></a><a href="#catalogo" data-brand="Innedit"><img src="./images/marca-innedit.webp" alt="Innedit"></a></div>
+ </section>
+ <section class="catalog" id="catalogo" aria-labelledby="catalog-heading"><div class="wide">
+  <div class="section-head"><div><h2 id="catalog-heading">Novedades</h2><p id="catalog-subtitle">Lo más reciente en ZL Boutique</p></div><a id="catalog-toggle" href="#catalogo" data-filter="todos">Ver todo <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a></div>
+  <div class="products" id="products"></div><noscript><p>Activa JavaScript para explorar el catálogo y armar tu pedido.</p></noscript>
+ </div></section>
+</main>
+<footer id="contacto"><div class="wide footer-grid">
+ <section><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-store"/></svg><div><h2><button class="stores" data-info="stores">Visítanos en tienda</button></h2><p><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-pin"/></svg> Plaza San Ignacio Local 14</p><p><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-pin"/></svg> Plaza Arcada Local 204</p></div></section>
+ <section><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-phone"/></svg><div><h2>WhatsApp</h2><p>844 492 6769</p><a class="chat" href="https://wa.me/528444926769" target="_blank" rel="noopener">Chatear ahora</a></div></section>
+ <section><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-user"/></svg><div><h2>Síguenos</h2><a class="social" href="https://www.instagram.com/z_lboutiquee/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-instagram"/></svg> @z_lboutiquee</a></div></section>
+</div></footer>
+<div class="sr" id="status" role="status"></div>
+<dialog id="modal" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><form method="dialog"><button class="close" aria-label="Cerrar">×</button></form></div><div id="dialog-content"></div></dialog>
+</body>
+</html>
+
